@@ -1,0 +1,12 @@
+# Unreal Engine temp folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio temp folders
+.vs/
+*.sln
+*.vcxproj
+*.filters
